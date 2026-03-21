@@ -1,2 +1,2 @@
 * [Home](Home)
-* [Getting Started](Getting Started)
+* [Getting Started](https://github.com/MPAS-Dev/MPAS-ESM/wiki/Getting-Started)
