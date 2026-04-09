@@ -34,3 +34,9 @@ The simple `MPAS-DOCN` configuration can be built using following command:
 ```
 
 In this case, data ocean (DOCN) capability is provided by Community Data Models for Earth Prediction Systems ([CDEPS](https://github.com/ESCOMP/CDEPS)) and detailed documentation about the CDEPS can be found in [here](https://escomp.github.io/CDEPS/versions/master/html/index.html).
+
+To use active ocean model component `MPAS-MOM6` configuration can be built using following command:
+
+```
+./build.sh --compiler=intel --component-list=mom6,cmeps --remove --verbose
+```
