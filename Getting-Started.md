@@ -46,7 +46,7 @@ To use active ocean model component `MPAS-MOM6` configuration can be built using
 ### Regional ###
 
 ```
-./build.sh --compiler=intel --component-list=mom6,cmeps --remove --verbose --regional
+./build.sh --compiler=intel --component-list=mom6,cmeps --remove --verbose --regional --install-dir=$PWD/install_regional
 ```
 
 This will build MOM6 with `dynamic_symmetric` and also enable CDEPS inline capability under CMEPS to fill unmapped regions.
