@@ -16,9 +16,7 @@ MPAS build. It is **off by default**, because it costs performance, so you have
 to ask for it. MOM6 and CMEPS set strict floating-point in their own
 `CMakeLists.txt` regardless of this flag, so `--reprod` governs MPAS only.
 
-Every result in [What has been verified](#what-has-been-verified) was obtained
-with `--reprod`. Standalone MPAS has been observed **not** to reproduce on
-restart without it.
+Standalone MPAS has been observed **not** to reproduce on restart without it.
 
 It is tempting to assume the flag is unnecessary because both legs run the same
 executable, so any reassociation or FMA contraction should apply identically and
